@@ -1,6 +1,6 @@
 cask "pleat" do
-  version "1.2.0"
-  sha256 "3c37c4961e4d58c40576f3b042e1dcca8807de51a30e2f151c4db11357dd9af3"
+  version "1.2.1"
+  sha256 "2b6c6cc1801b07f66e357f4ac7697cc6218bf1b621e190ad21722cbf635dd8af"
 
   url "https://github.com/cococool13/pleat/releases/download/v#{version}/Pleat.zip"
   name "Pleat"
