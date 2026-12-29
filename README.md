@@ -30,12 +30,6 @@ Install [Ember](https://ember.cohencool.workers.dev): warms and dims the display
 brew install --cask cococool13/tap/ember
 ```
 
-Install [Halo](https://cohencool.com/halo): menu bar companion for one Tesla.
-
-```sh
-brew install --cask cococool13/tap/halo
-```
-
 Install [Mothlight](https://mothlight.cohencool.workers.dev): fast native player for Apple Music.
 
 ```sh
