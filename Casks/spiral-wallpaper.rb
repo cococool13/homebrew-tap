@@ -1,6 +1,6 @@
 cask "spiral-wallpaper" do
-  version "2.0.2"
-  sha256 "330fd5383dbbf81dd2847320fa43be27136f50a0e7e71fe86927021b0efe6b22"
+  version "3.0.0"
+  sha256 "e6a778650eb8bbb2cd85b5ab10a5589ce63b9fad775c6cf9c13e610a0c52d388"
 
   url "https://github.com/cococool13/spiral/releases/download/v#{version}/Spiral_#{version}_universal.dmg",
       verified: "github.com/cococool13/spiral/"
@@ -8,7 +8,8 @@ cask "spiral-wallpaper" do
   desc "Set wallpapers and typeset resumes in one app"
   homepage "https://spiralcc.tech/"
 
-  depends_on macos: :ventura
+  # Needs 14.4; Homebrew only checks the major version.
+  depends_on macos: :sonoma
 
   app "Spiral.app"
 
