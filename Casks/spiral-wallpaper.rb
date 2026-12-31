@@ -1,6 +1,6 @@
 cask "spiral-wallpaper" do
-  version "3.0.0"
-  sha256 "e6a778650eb8bbb2cd85b5ab10a5589ce63b9fad775c6cf9c13e610a0c52d388"
+  version "3.1.0"
+  sha256 "dbcad58976b2798fee7f89ff102c015516def052258074a70d11ba7341ad617d"
 
   url "https://github.com/cococool13/spiral/releases/download/v#{version}/Spiral_#{version}_universal.dmg",
       verified: "github.com/cococool13/spiral/"
